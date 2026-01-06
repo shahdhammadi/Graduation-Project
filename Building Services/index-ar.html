@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فيكس إت - خدمات الصيانة والتنظيف الاحترافية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css">
+</head>
+<body class="rtl">
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-tools" style="font-size: 2rem; color: var(--accent-light);"></i>
+                <span class="logo-text">فيكس إت</span>
+            </div>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index-ar.html">الرئيسية</a></li>
+                    <li><a href="features/cleaning/cleaning-services.html">خدمات التنظيف</a></li>
+                    <li><a href="features/maintenance/maintenance-services.html">خدمات الصيانة</a></li>
+                    <li><a href="features/gallery/gallery.html">المعرض</a></li>
+                    <li><a href="features/about/about.html">من نحن</a></li>
+                    <li><a href="features/faq/faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="features/auth/login.html" class="login-nav-btn">
+                        <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                    </a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="lang-toggle" id="lang-toggle" onclick="switchLanguage()">EN</button>
+                <button class="dark-mode-toggle" id="dark-mode-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with 3D Shape -->
+    <section class="hero" id="home">
+        <!-- 3D Shape Background -->
+        <div class="hero-3d-shape">
+            <iframe src='https://my.spline.design/claritystream-jBgZNU5kGxx2PZ5kfBSD85qJ/' 
+                    frameborder='0' 
+                    width='100%' 
+                    height='100%'
+                    loading="lazy"
+                    title="3D Background Shape">
+            </iframe>
+        </div>
+        
+        <!-- Wave animations (subtle background) -->
+        <div class="hero-wave"></div>
+        <div class="hero-wave"></div>
+        <div class="hero-wave"></div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1>خدمات تنظيف وصيانة موثوقة يمكنك الاعتماد عليها</h1>
+                <p>خدمات صيانة وتنظيف المباني الاحترافية للمجمعات السكنية والمدارس والمؤسسات مع مزودي خدمات معتمدين.</p>
+                
+                <a href="features/contact/contact.html" class="cta-button">
+                    احجز خدمة الآن
+                    <div class="star-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <defs></defs>
+                            <g id="Layer_x0020_1">
+                                <metadata id="CorelCorpID_0Corel-Layer"></metadata>
+                                <path class="fil0" d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z"></path>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="star-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <defs></defs>
+                            <g id="Layer_x0020_1">
+                                <metadata id="CorelCorpID_0Corel-Layer"></metadata>
+                                <path class="fil0" d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z"></path>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="star-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <defs></defs>
+                            <g id="Layer_x0020_1">
+                                <metadata id="CorelCorpID_0Corel-Layer"></metadata>
+                                <path class="fil0" d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z"></path>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="star-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <defs></defs>
+                            <g id="Layer_x0020_1">
+                                <metadata id="CorelCorpID_0Corel-Layer"></metadata>
+                                <path class="fil0" d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z"></path>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="star-5">
+                        <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <defs></defs>
+                            <g id="Layer_x0020_1">
+                                <metadata id="CorelCorpID_0Corel-Layer"></metadata>
+                                <path class="fil0" d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z"></path>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="star-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 784.11 815.53" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <defs></defs>
+                            <g id="Layer_x0020_1">
+                                <metadata id="CorelCorpID_0Corel-Layer"></metadata>
+                                <path class="fil0" d="M392.05 0c-20.9,210.08 -184.06,378.41 -392.05,407.78 207.96,29.37 371.12,197.68 392.05,407.74 20.93,-210.06 184.09,-378.37 392.05,-407.74 -207.98,-29.38 -371.16,-197.69 -392.06,-407.78z"></path>
+                            </g>
+                        </svg>
+                    </div>
+                </a>
+                
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>خدماتنا</h2>
+                <p>حلول تنظيف وصيانة شاملة لجميع أنواع المباني والمرافق</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Cleaning Services -->
+                <div class="service-box">
+                    <span></span>
+                    <div class="box-content">
+                        <div class="service-icon">
+                            <i class="fas fa-broom"></i>
+                        </div>
+                        <h3>خدمات التنظيف</h3>
+                        <p>تنظيف احترافي للمنازل، الأماكن المشتركة، النوافذ، الحدائق، والمزيد.</p>
+                        <a href="features/cleaning/cleaning-services.html" class="service-btn">عرض التفاصيل</a>
+                    </div>
+                </div>
+                
+                <!-- Maintenance Services -->
+                <div class="service-box">
+                    <span></span>
+                    <div class="box-content">
+                        <div class="service-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>خدمات الصيانة</h3>
+                        <p>صيانة كهرباء، سباكة، غاز، مصاعد، وأعمال معدنية بواسطة فنيين معتمدين.</p>
+                        <a href="features/maintenance/maintenance-services.html" class="service-btn">عرض التفاصيل</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Why Us Section -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>لماذا تختارنا؟</h2>
+                <p>ما يجعل فيكس إت الخيار الأفضل لاحتياجات الصيانة الخاصة بك</p>
+            </div>
+            
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="main-content">
+                        <div class="header">
+                            <span>منذ</span>
+                            <span>2018</span>
+                        </div>
+                        <p class="heading">فنيون معتمدون</p>
+                        <div class="categories">
+                            <span>خبراء</span>
+                            <span>معتمدون</span>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        ضمان الجودة
+                    </div>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="main-content">
+                        <div class="header">
+                            <span>دعم</span>
+                            <span>24/7</span>
+                        </div>
+                        <p class="heading">خدمات الطوارئ</p>
+                        <div class="categories">
+                            <span>سريع</span>
+                            <span>موثوق</span>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        متاح دائمًا
+                    </div>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="main-content">
+                        <div class="header">
+                            <span>رضا</span>
+                            <span>100%</span>
+                        </div>
+                        <p class="heading">ضمان العميل</p>
+                        <div class="categories">
+                            <span>موثوق</span>
+                            <span>مضمون</span>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        وعد الرضا
+                    </div>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="main-content">
+                        <div class="header">
+                            <span>استجابة</span>
+                            <span>سريعة</span>
+                        </div>
+                        <p class="heading">وقت استجابة سريع</p>
+                        <div class="categories">
+                            <span>ساعة واحدة</span>
+                            <span>استجابة</span>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        خدمة سريعة
+                    </div>
+                </div>
+                
+                <div class="trust-card">
+                    <div class="main-content">
+                        <div class="header">
+                            <span>أسعار</span>
+                            <span>مناسبة</span>
+                        </div>
+                        <p class="heading">أسعار تنافسية</p>
+                        <div class="categories">
+                            <span>عادل</span>
+                            <span>شفاف</span>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        أفضل قيمة
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>ماذا يقول عملاؤنا</h2>
+                <p>تعليقات حقيقية من عملائنا الراضين</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="main-content">
+                        <div class="header">
+                            <span>شهادة</span>
+                            <span>★★★★★</span>
+                        </div>
+                        <p class="heading">"احترافية ودقة عالية"</p>
+                        <div class="testimonial-content">
+                            "كان فريق التنظيف محترفًا ودقيقًا للغاية. لم تكن الأماكن المشتركة في مبنانا أبدًا بهذا النظافة. موصى به بشدة!"
+                        </div>
+                        <div class="categories">
+                            <span>تنظيف</span>
+                            <span>احترافي</span>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        <div class="author-info">
+                            <h4>أحمد سامي</h4>
+                            <p>مدير مجمع سكني</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="main-content">
+                        <div class="header">
+                            <span>شهادة</span>
+                            <span>★★★★★</span>
+                        </div>
+                        <p class="heading">"استجابة طارئة سريعة"</p>
+                        <div class="testimonial-content">
+                            "استجابة سريعة لمشكلة السباكة الطارئة. وصل الفني خلال ساعة وقام بإصلاح المشكلة بكفاءة."
+                        </div>
+                        <div class="categories">
+                            <span>صيانة</span>
+                            <span>طارئ</span>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        <div class="author-info">
+                            <h4>مريم جابر</h4>
+                            <p>مديرة مدرسة</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="main-content">
+                        <div class="header">
+                            <span>شهادة</span>
+                            <span>★★★★★</span>
+                        </div>
+                        <p class="heading">"خدمة منتظمة بلا عيوب"</p>
+                        <div class="testimonial-content">
+                            "كانت خدمة الصيانة المنتظمة للمصاعد لدينا بلا عيوب. الفريق دائمًا في الموعد ومحترف."
+                        </div>
+                        <div class="categories">
+                            <span>صيانة</span>
+                            <span>موثوق</span>
+                        </div>
+                    </div>
+                    <div class="footer">
+                        <div class="author-info">
+                            <h4>خالد المنصوري</h4>
+                            <p>مالك مبنى تجاري</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<br> <br> <br> <br> <br> <br> <br> 
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>فيكس إت</h3>
+                    <p>خدمات صيانة وتنظيف المباني الاحترافية مع مزودي خدمات معتمدين.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index-ar.html">الرئيسية</a></li>
+                        <li><a href="features/cleaning/cleaning-services.html">خدمات التنظيف</a></li>
+                        <li><a href="features/maintenance/maintenance-services.html">خدمات الصيانة</a></li>
+                        <li><a href="features/gallery/gallery.html">المعرض</a></li>
+                        <li><a href="features/about/about.html">من نحن</a></li>
+                        <li><a href="features/contact/contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>اتصل بنا</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 الحي التجاري، المدينة</li>
+                        <li><i class="fas fa-phone"></i> +123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@fixit.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 فيكس إت. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Bubble -->
+    <div class="chat-bubble">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        function switchLanguage() {
+            // This will switch to English version
+            window.location.href = 'index.html';
+        }
+
+        // Dark mode toggle functionality
+        document.getElementById('dark-mode-toggle').addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            const icon = this.querySelector('i');
+            if (document.body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+                localStorage.setItem('darkMode', 'enabled');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+                localStorage.setItem('darkMode', 'disabled');
+            }
+        });
+
+        // Check for saved dark mode preference
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            document.body.classList.add('dark-mode');
+            const icon = document.querySelector('#dark-mode-toggle i');
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+        }
+    </script>
+</body>
+</html>
