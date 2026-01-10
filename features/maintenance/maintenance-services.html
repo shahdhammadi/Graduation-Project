@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance Services - FixIt</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="maintenance.css">
+</head>
+<body>
+    <!-- Header - Updated with FixIt logo and dark mode -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <!-- FixIt Logo -->
+                <img src="../../assets/images/logo2.png" alt="FixIt Logo" class="logo-img">
+                <span class="logo-text">FixIt</span>
+            </div>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../cleaning/cleaning-services.html">Cleaning Services</a></li>
+                    <li><a href="maintenance-services.html">Maintenance Services</a></li>
+                    <li><a href="../gallery/gallery.html">Gallery</a></li>
+                    <li><a href="../about/about.html">About Us</a></li>
+                    <li><a href="../faq/faq.html">FAQ</a></li>
+                    <li><a href="../auth/login.html" class="login-nav-btn">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="lang-toggle" id="lang-toggle" onclick="switchLanguage()">AR</button>
+                <button class="dark-mode-toggle" id="dark-mode-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-maintenance-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="tracking-in-contract">About Our Maintenance Service</h2>
+                <p>Experience premium maintenance services with our certified technicians dedicated to excellence</p>
+            </div>
+            
+            <div class="cards-container cards">
+                <div class="card-item card-1">
+                    <p class="tip">Certified Expertise</p>
+                    <p class="second-text">Our team consists of licensed and certified technicians who follow industry standards and maintain the highest quality of workmanship with precision.</p>
+                </div>
+                <div class="card-item card-2">
+                    <p class="tip">Quick Response</p>
+                    <p class="second-text">We understand the urgency of maintenance issues. Our team provides prompt response times and efficient solutions to minimize downtime.</p>
+                </div>
+                <div class="card-item card-3">
+                    <p class="tip">Quality Assurance</p>
+                    <p class="second-text">We use premium parts and follow stringent quality checks to ensure every repair and maintenance job meets or exceeds industry standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Maintenance Services</h2>
+                <p>Discover our comprehensive range of professional maintenance solutions with beautiful animated cards</p>
+            </div>
+            
+            <div class="services-detailed-grid">
+                <!-- Electrical Repair -->
+                <div class="e-card playing card-1">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/Electrical Repair Icon.png" alt="Electrical Repair" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Electrical Service</div>
+                        <div class="service-name">Electrical Repair</div>
+                        <div class="service-features-list">
+                            • Fault detection & repair<br>
+                            • Safe electrical maintenance<br>
+                            • Certified technicians
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('electrical-repair')">Book Service</button>
+                </div>
+                
+                <!-- Home Electrical -->
+                <div class="e-card playing card-2">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/Home Electrical Appliances.png" alt="Home Electrical" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Comprehensive Service</div>
+                        <div class="service-name">Home Electrical</div>
+                        <div class="service-features-list">
+                            • Installation & maintenance<br>
+                            • Wiring inspection<br>
+                            • System upgrades
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('home-electrical')">Book Service</button>
+                </div>
+                
+                <!-- Plumbing Service -->
+                <div class="e-card playing card-3">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/Water Tap Icon.png" alt="Plumbing Service" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Professional Service</div>
+                        <div class="service-name">Plumbing Service</div>
+                        <div class="service-features-list">
+                            • Leak detection & repair<br>
+                            • Drainage solutions<br>
+                            • Water system maintenance
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('plumbing-service')">Book Service</button>
+                </div>
+                
+                <!-- Gas Maintenance -->
+                <div class="e-card playing card-1">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/Gas Icon.png" alt="Gas Maintenance" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Gas & HVAC Service</div>
+                        <div class="service-name">Gas Maintenance</div>
+                        <div class="service-features-list">
+                            • HVAC system maintenance<br>
+                            • Gas line inspection<br>
+                            • Performance optimization
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('gas-maintenance')">Book Service</button>
+                </div>
+                
+                <!-- Elevator Maintenance -->
+                <div class="e-card playing card-2">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/Elevator Repair Icon.png" alt="Elevator Maintenance" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Specialized Service</div>
+                        <div class="service-name">Elevator Maintenance</div>
+                        <div class="service-features-list">
+                            • Periodic maintenance<br>
+                            • Safety inspections<br>
+                            • Emergency repairs
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('elevator-maintenance')">Book Service</button>
+                </div>
+                
+                <!-- Aluminum Work -->
+                <div class="e-card playing card-3">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/Metal Work Icon.png" alt="Aluminum Work" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Metal Work Service</div>
+                        <div class="service-name">Aluminum Work</div>
+                        <div class="service-features-list">
+                            • Installation & maintenance<br>
+                            • Metal works<br>
+                            • Quality craftsmanship
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('aluminum-work')">Book Service</button>
+                </div>
+                
+                <!-- HVAC Maintenance -->
+                <div class="e-card playing card-1">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/HVAC Service Icon.png" alt="HVAC Maintenance" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Air Conditioning</div>
+                        <div class="service-name">HVAC Maintenance</div>
+                        <div class="service-features-list">
+                            • AC system cleaning<br>
+                            • Performance optimization<br>
+                            • Year-round comfort
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('hvac-maintenance')">Book Service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="join-team-section">
+        <div class="container">
+
+            <div class="color-dots">
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            </div>
+
+            <h2>Join Our Professional Maintenance Team</h2>
+            <p>Become part of our growing family of maintenance professionals. We offer competitive rates, flexible schedules, and ongoing training to help you succeed in your technical career.</p>
+            
+            <button class="custom-button shake-bottom">
+                <div class="bg"></div>
+                <div class="wrap">
+                    <div class="content">
+                        <span class="char">
+                            <span>J</span>
+                            <span>o</span>
+                            <span>i</span>
+                            <span>n</span>
+                            <span> </span>
+                            <span>U</span>
+                            <span>s</span>
+                            <span> </span>
+                            <span>N</span>
+                            <span>o</span>
+                            <span>w</span>
+                            <span>!</span>
+                        </span>
+                    </div>
+                </div>
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2023 FixIt. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Language switcher
+    function switchLanguage() {
+        window.location.href = 'maintenance-services-ar.html';
+    }
+
+    // Dark mode toggle functionality
+    document.getElementById('dark-mode-toggle').addEventListener('click', function() {
+        document.body.classList.toggle('dark-mode');
+        const icon = this.querySelector('i');
+        if (document.body.classList.contains('dark-mode')) {
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+            localStorage.setItem('darkMode', 'enabled');
+        } else {
+            icon.classList.remove('fa-sun');
+            icon.classList.add('fa-moon');
+            localStorage.setItem('darkMode', 'disabled');
+        }
+    });
+
+    // Check for saved dark mode preference
+    if (localStorage.getItem('darkMode') === 'enabled') {
+        document.body.classList.add('dark-mode');
+        const icon = document.querySelector('#dark-mode-toggle i');
+        icon.classList.remove('fa-moon');
+        icon.classList.add('fa-sun');
+    }
+
+    // Book service function - opens booking page
+    function bookService(serviceType) {
+        // Store the selected service type
+        localStorage.setItem('selectedService', serviceType);
+        localStorage.setItem('serviceCategory', 'maintenance');
+        
+        // Redirect to booking page
+        window.location.href = 'booking-form.html';
+    }
+
+    // E-Card click events
+    const eCards = document.querySelectorAll('.e-card');
+    eCards.forEach(card => {
+        card.addEventListener('click', function() {
+            const serviceName = this.querySelector('.service-name').textContent;
+            console.log(`Viewing details for: ${serviceName}`);
+        });
+        
+        // Add hover animation
+        card.addEventListener('mouseenter', function() {
+            this.classList.add('playing');
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.classList.remove('playing');
+        });
+    });
+    
+    // Join team button
+    document.querySelector('.custom-button').addEventListener('click', function() {
+        window.location.href = '../auth/role-selection.html';
+    });
+    
+    // About cards hover effect
+    const cards = document.querySelectorAll('.card-item');
+    cards.forEach(card => {
+        card.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-15px) scale(1.02)';
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0) scale(1)';
+        });
+    });
+    
+    // Initialize all e-cards with playing class on load
+    window.addEventListener('load', function() {
+        eCards.forEach(card => {
+            card.classList.add('playing');
+            // Remove playing class after 3 seconds to save resources
+            setTimeout(() => {
+                card.classList.remove('playing');
+            }, 3000);
+        });
+        
+        // Add floating animation to colorful dots
+        const dots = document.querySelectorAll('.color-dot');
+        dots.forEach((dot, index) => {
+            dot.style.animationDelay = `${index * 0.5}s`;
+        });
+    });
+
+    // Mobile menu toggle functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mainNav = document.getElementById('main-nav');
+    
+    if (mobileMenuBtn && mainNav) {
+        mobileMenuBtn.addEventListener('click', function() {
+            mainNav.classList.toggle('active');
+            // Toggle menu icon
+            const icon = this.querySelector('i');
+            if (mainNav.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Close menu when clicking on a link
+        const navLinks = mainNav.querySelectorAll('a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mainNav.classList.remove('active');
+                mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+            });
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            if (!mainNav.contains(event.target) && !mobileMenuBtn.contains(event.target)) {
+                mainNav.classList.remove('active');
+                mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+            }
+        });
+    }
+    
+    // Handle window resize
+    window.addEventListener('resize', function() {
+        if (window.innerWidth > 992 && mainNav) {
+            mainNav.classList.remove('active');
+            const menuIcon = document.querySelector('#mobile-menu-btn i');
+            if (menuIcon) {
+                menuIcon.classList.remove('fa-times');
+                menuIcon.classList.add('fa-bars');
+            }
+        }
+    });
+});
+
+
+    </script>
+</body>
+</html>

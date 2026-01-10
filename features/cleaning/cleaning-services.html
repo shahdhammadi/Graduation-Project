@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleaning Services - FixIt</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="cleaning.css">
+</head>
+<body>
+    <!-- Header - Updated with FixIt logo and dark mode -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <!-- FixIt Logo -->
+                <img src="../../assets/images/logo2.png" alt="FixIt Logo" class="logo-img">
+                <span class="logo-text">FixIt</span>
+            </div>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="cleaning-services.html">Cleaning Services</a></li>
+                    <li><a href="../maintenance/maintenance-services.html">Maintenance Services</a></li>
+                    <li><a href="../gallery/gallery.html">Gallery</a></li>
+                    <li><a href="../about/about.html">About Us</a></li>
+                    <li><a href="../faq/faq.html">FAQ</a></li>
+                    <li><a href="../auth/login.html" class="login-nav-btn">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="lang-toggle" id="lang-toggle" onclick="switchLanguage()">AR</button>
+                <button class="dark-mode-toggle" id="dark-mode-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-cleaning-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="tracking-in-contract">About Our Cleaning Service</h2>
+                <p>Experience premium cleaning services with our professional team dedicated to excellence</p>
+            </div>
+            
+            <div class="cards-container cards">
+                <div class="card-item card-1">
+                    <p class="tip">High Professionalism</p>
+                    <p class="second-text">Our team consists of trained and certified cleaning professionals who follow industry best practices and maintain the highest standards of service with meticulous attention to detail.</p>
+                </div>
+                <div class="card-item card-2">
+                    <p class="tip">Accuracy in Performance</p>
+                    <p class="second-text">We pay attention to every detail, ensuring thorough cleaning and sanitation of all areas. Our systematic approach guarantees consistent, high-quality results every time.</p>
+                </div>
+                <div class="card-item card-3">
+                    <p class="tip">Eco-Friendly Solutions</p>
+                    <p class="second-text">We use environmentally safe cleaning products and sustainable methods to protect your health and our planet while delivering exceptional, streak-free results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Cleaning Services</h2>
+                <p>Discover our comprehensive range of professional cleaning solutions with beautiful animated cards</p>
+            </div>
+            
+            <div class="services-detailed-grid">
+                <!-- Home Cleaning -->
+                <div class="e-card playing card-1">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/cleaning-house-icon.png" alt="Home Cleaning" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Complete Service</div>
+                        <div class="service-name">Home Cleaning</div>
+                        <div class="service-features-list">
+                            • All rooms & spaces<br>
+                            • Eco-friendly products<br>
+                            • Professional equipment
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('home-cleaning')">Book Service</button>
+                </div>
+                
+                <!-- Stairwell Cleaning -->
+                <div class="e-card playing card-2">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/stairs-icon.png" alt="Stairwell Cleaning" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Professional Service</div>
+                        <div class="service-name">Stairwell Cleaning</div>
+                        <div class="service-features-list">
+                            • Common areas cleaning<br>
+                            • Handrail sanitization<br>
+                            • Wall & corner cleaning
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('stairwell-cleaning')">Book Service</button>
+                </div>
+                
+                <!-- Sofa Cleaning -->
+                <div class="e-card playing card-3">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/couch-cleaning-icon.png" alt="Sofa Cleaning" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Deep Cleaning</div>
+                        <div class="service-name">Sofa Cleaning</div>
+                        <div class="service-features-list">
+                            • Fabric preservation<br>
+                            • Stain removal<br>
+                            • Modern techniques
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('sofa-cleaning')">Book Service</button>
+                </div>
+                
+                <!-- Window Cleaning -->
+                <div class="e-card playing card-4">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/window-cleaner-icon.png" alt="Window Cleaning" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Exterior/Interior</div>
+                        <div class="service-name">Window Cleaning</div>
+                        <div class="service-features-list">
+                            • Streak-free cleaning<br>
+                            • Frame & sill wiping<br>
+                            • Hard-to-reach access
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('window-cleaning')">Book Service</button>
+                </div>
+                
+                <!-- Garden Cleaning -->
+                <div class="e-card playing card-5">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/garden-icon.png" alt="Garden Cleaning" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Outdoor Service</div>
+                        <div class="service-name">Garden Cleaning</div>
+                        <div class="service-features-list">
+                            • Trimming & arrangement<br>
+                            • Debris removal<br>
+                            • Pressure washing
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('garden-cleaning')">Book Service</button>
+                </div>
+                
+                <!-- Water Tank Cleaning -->
+                <div class="e-card playing card-6">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/water-filter-icon.png" alt="Water Tank Cleaning" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Specialized Service</div>
+                        <div class="service-name">Water Tank Cleaning</div>
+                        <div class="service-features-list">
+                            • Tank drainage<br>
+                            • Sterilization<br>
+                            • Filter replacement
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('watertank-cleaning')">Book Service</button>
+                </div>
+                
+                <!-- Pest Control -->
+                <div class="e-card playing card-1">
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    <div class="wave"></div>
+                    
+                    <div class="infotop">
+                        <div class="e-card-icon">
+                            <img src="../../assets/images/control-arrows-icon.png" alt="Pest Control" class="service-icon-img">
+                        </div>
+                        <div class="service-type">Protection Service</div>
+                        <div class="service-name">Pest Control</div>
+                        <div class="service-features-list">
+                            • Rodent control<br>
+                            • Safe materials<br>
+                            • Certified methods
+                        </div>
+                    </div>
+                    <button class="e-card-book-btn" onclick="bookService('pest-control')">Book Service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="join-team-section">
+        <div class="container">
+
+            <div class="color-dots">
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            <div class="color-dot"></div>
+            </div>
+
+            <h2>Join Our Professional Cleaning Team</h2>
+            <p>Become part of our growing family of cleaning professionals. We offer competitive rates, flexible schedules, and ongoing training to help you succeed in your cleaning career.</p>
+            
+            <button class="custom-button shake-bottom">
+                <div class="bg"></div>
+                <div class="wrap">
+                    <div class="content">
+                        <span class="char">
+                            <span>J</span>
+                            <span>o</span>
+                            <span>i</span>
+                            <span>n</span>
+                            <span> </span>
+                            <span>U</span>
+                            <span>s</span>
+                            <span> </span>
+                            <span>N</span>
+                            <span>o</span>
+                            <span>w</span>
+                            <span>!</span>
+                        </span>
+                    </div>
+                </div>
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2023 FixIt. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    // Language switcher
+    function switchLanguage() {
+        window.location.href = 'cleaning-services-ar.html';
+    }
+
+    // Dark mode toggle functionality
+    document.getElementById('dark-mode-toggle').addEventListener('click', function() {
+        document.body.classList.toggle('dark-mode');
+        const icon = this.querySelector('i');
+        if (document.body.classList.contains('dark-mode')) {
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+            localStorage.setItem('darkMode', 'enabled');
+        } else {
+            icon.classList.remove('fa-sun');
+            icon.classList.add('fa-moon');
+            localStorage.setItem('darkMode', 'disabled');
+        }
+    });
+
+    // Check for saved dark mode preference
+    if (localStorage.getItem('darkMode') === 'enabled') {
+        document.body.classList.add('dark-mode');
+        const icon = document.querySelector('#dark-mode-toggle i');
+        icon.classList.remove('fa-moon');
+        icon.classList.add('fa-sun');
+    }
+
+    // Book service function - opens booking page
+    function bookService(serviceType) {
+        // Store the selected service type
+        localStorage.setItem('selectedService', serviceType);
+        
+        // Redirect to booking page
+        window.location.href = 'booking-form.html';
+    }
+
+    // E-Card click events
+    const eCards = document.querySelectorAll('.e-card');
+    eCards.forEach(card => {
+        card.addEventListener('click', function() {
+            const serviceName = this.querySelector('.service-name').textContent;
+            console.log(`Viewing details for: ${serviceName}`);
+        });
+        
+        // Add hover animation
+        card.addEventListener('mouseenter', function() {
+            this.classList.add('playing');
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.classList.remove('playing');
+        });
+    });
+    
+    // Join team button
+    document.querySelector('.custom-button').addEventListener('click', function() {
+        window.location.href = '../auth/role-selection.html';
+    });
+    
+    // About cards hover effect
+    const cards = document.querySelectorAll('.card-item');
+    cards.forEach(card => {
+        card.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-15px) scale(1.02)';
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0) scale(1)';
+        });
+    });
+    
+    // Initialize all e-cards with playing class on load
+    window.addEventListener('load', function() {
+        eCards.forEach(card => {
+            card.classList.add('playing');
+            // Remove playing class after 3 seconds to save resources
+            setTimeout(() => {
+                card.classList.remove('playing');
+            }, 3000);
+        });
+        
+        // Add floating animation to colorful dots
+        const dots = document.querySelectorAll('.color-dot');
+        dots.forEach((dot, index) => {
+            dot.style.animationDelay = `${index * 0.5}s`;
+        });
+    });
+    </script>
+</body>
+</html>
